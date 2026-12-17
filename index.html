@@ -1,0 +1,702 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lenguajes Artísticos | Saberes prioritarios y trabajos prácticos · ESRN N.º 23</title>
+  <meta name="description" content="Saberes prioritarios y trabajos prácticos de Lenguajes Artísticos (Música, Artes Visuales y Teatro) de 1.º a 4.º año, turnos mañana y tarde. ESRN N.º 23, Cinco Saltos.">
+  <meta name="author" content="ESRN N.º 23 · Cinco Saltos">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#6b1a1e">
+
+  <!-- Open Graph / redes -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Lenguajes Artísticos · ESRN N.º 23">
+  <meta property="og:title" content="Lenguajes Artísticos · Trabajos prácticos">
+  <meta property="og:description" content="Elegí tu turno y tu año, leé los saberes prioritarios y descargá tu trabajo práctico.">
+
+  <!-- Íconos -->
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <!-- Estilos (compilados desde src/scss con npm run build:css) -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!-- Datos estructurados (SEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "ESRN N.º 23",
+    "description": "Escuela Secundaria Río Negro N.º 23. Área de Lenguajes Artísticos.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Cinco Saltos",
+      "addressRegion": "Río Negro",
+      "addressCountry": "AR"
+    }
+  }
+  </script>
+
+  <!-- Scripts: Bootstrap (menú) y lógica del sitio -->
+  <script src="assets/js/vendor/bootstrap.bundle.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#materiales">Ir a los materiales</a>
+
+  <!-- ===== Encabezado ===== -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand-md" aria-label="Navegación principal">
+      <div class="container">
+        <a class="brand" href="#inicio" aria-label="Lenguajes Artísticos, inicio">
+          <img class="brand-logo" src="assets/img/logo-esrn23.png" alt="Escudo de la ESRN N.º 23" width="48" height="48">
+          <span><strong>Lenguajes Artísticos</strong><small>ESRN N.º 23 · Cinco Saltos</small></span>
+        </a>
+        <button class="navbar-toggler menu-button" type="button" data-bs-toggle="collapse" data-bs-target="#main-nav" aria-controls="main-nav" aria-expanded="false" aria-label="Abrir menú">Menú</button>
+        <div class="collapse navbar-collapse main-nav" id="main-nav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#cursos">Cursos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#materiales">Materiales</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contacto">Docentes</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Portada ===== -->
+    <section id="inicio" class="hero">
+      <div class="container hero__inner">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-7 hero-copy">
+            <span class="eyebrow">Material de consulta para estudiantes</span>
+            <h1>Los saberes prioritarios de Lenguajes Artísticos, en un solo lugar.</h1>
+            <p>Elegí tu año para ver qué vamos a trabajar, leer los saberes prioritarios y descargar el trabajo práctico.</p>
+            <figure class="hero-video">
+              <video controls playsinline preload="metadata" aria-label="Video explicativo: cómo descargar el trabajo práctico desde la computadora">
+                <source src="./assets/video/video-como-descargar-TP-PC.mp4" type="video/mp4">
+                Tu navegador no puede reproducir este video. <a href="./assets/video/video-como-descargar-TP-PC.mp4">Descargalo acá</a>.
+              </video>
+            </figure>
+          </div>
+          <div class="col-lg-5">
+            <aside class="consultas" aria-labelledby="consultas-title">
+              <span class="eyebrow">¿Tenés dudas?</span>
+              <h2 id="consultas-title">Horario de consultas</h2>
+              <ul class="consultas__list">
+                <li><span>Turno mañana</span><strong>Miércoles · 8 a 10 hs</strong></li>
+                <li><span>Turno tarde</span><strong>Miércoles · 13:30 a 15:30 hs</strong></li>
+              </ul>
+              <p class="consultas__note">Consultá a tus profes en ese horario.</p>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Cómo usar el sitio ===== -->
+    <section class="help-section" aria-labelledby="help-title">
+      <div class="container">
+        <div class="row g-4 g-lg-5">
+          <div class="col-lg-4">
+            <span class="eyebrow">¿Cómo usar el sitio?</span>
+            <h2 id="help-title">Tres pasos simples</h2>
+          </div>
+          <div class="col-lg-8">
+            <ol class="steps">
+              <li><span>1</span><div><strong>Elegí tu turno y tu año</strong><p>Seleccioná turno mañana o tarde y después 1.º, 2.º, 3.º o 4.º año.</p></div></li>
+              <li><span>2</span><div><strong>Leé los saberes</strong><p>Revisá qué vamos a trabajar antes de empezar.</p></div></li>
+              <li><span>3</span><div><strong>Descargá el TP</strong><p>Abrí o guardá el archivo PDF en tu dispositivo.</p></div></li>
+            </ol>
+            <a class="button button-primary steps-button" href="#cursos">Buscar mi año <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Elegir turno y año ===== -->
+    <section id="cursos" class="course-strip" aria-labelledby="course-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Acceso rápido</span>
+            <h2 id="course-title">Elegí tu turno y tu año</h2>
+          </div>
+          <p>Primero elegí tu turno y después tu año, de 1.º a 4.º.</p>
+        </div>
+
+        <div class="turnos row g-3 mb-3" role="group" aria-label="Elegir turno">
+          <div class="col-md-6">
+            <button class="turno-btn" type="button" data-turno-btn="manana" aria-pressed="false">
+              <span>Turno mañana</span><strong>Orientación en Informática</strong>
+            </button>
+          </div>
+          <div class="col-md-6">
+            <button class="turno-btn" type="button" data-turno-btn="tarde" aria-pressed="false">
+              <span>Turno tarde</span><strong>Orientación en Comunicación</strong>
+            </button>
+          </div>
+        </div>
+
+        <div class="course-grid row g-3">
+          <div class="col-12 col-sm-6 col-lg-3">
+            <button class="course-tile" type="button" data-filter="1" aria-pressed="false">
+              <span>Lenguajes Artísticos</span><strong>1.º año</strong><small>Ver saberes →</small>
+            </button>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <button class="course-tile" type="button" data-filter="2" aria-pressed="false">
+              <span>Lenguajes Artísticos</span><strong>2.º año</strong><small>Ver saberes →</small>
+            </button>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <button class="course-tile" type="button" data-filter="3" aria-pressed="false">
+              <span>Lenguajes Artísticos</span><strong>3.º año</strong><small>Ver saberes →</small>
+            </button>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <button class="course-tile" type="button" data-filter="4" aria-pressed="false">
+              <span>Lenguajes Artísticos</span><strong>4.º año</strong><small>Ver saberes →</small>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Biblioteca de materiales ===== -->
+    <section id="materiales" class="materials" aria-labelledby="materials-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Biblioteca del aula</span>
+            <h2 id="materials-title">Saberes prioritarios y trabajos prácticos</h2>
+          </div>
+          <p id="materials-note">Usá los filtros para ver solamente lo de tu año.</p>
+        </div>
+
+        <div class="filters d-flex flex-wrap gap-2 mb-4" role="group" aria-label="Filtrar materiales por año">
+          <button class="filter" type="button" data-filter="all" aria-pressed="false">Todos</button>
+          <button class="filter" type="button" data-filter="1" aria-pressed="false">1.º año</button>
+          <button class="filter" type="button" data-filter="2" aria-pressed="false">2.º año</button>
+          <button class="filter" type="button" data-filter="3" aria-pressed="false">3.º año</button>
+          <button class="filter" type="button" data-filter="4" aria-pressed="false">4.º año</button>
+        </div>
+
+        <div class="materials-grid row g-4" aria-live="polite">
+          <div class="col-lg-6 material-item" data-turno="manana" data-course="1">
+            <article class="material-card h-100">
+              <div class="card-meta">
+                <span class="course-badge">1.º año</span>
+                <span>ESRN N.º 23</span>
+              </div>
+              <div class="card-icon" aria-hidden="true">♪</div>
+              <h3>Música</h3>
+              <p class="card-teacher">Prof. Cristian Contreras</p>
+              <p>Trabajo práctico con siete consignas: sonido y ruido, elementos del sonido, grafía musical, figuras y silencios, pentagrama y escala de Do.</p>
+              <details>
+                <summary>Ver saberes prioritarios</summary>
+                <div class="explanation">
+                  <ul>
+                    <li><strong>Sonido y ruido:</strong> diferencias y gráficos de sus ondas.</li>
+                    <li><strong>Elementos del sonido:</strong> cuáles son y qué explica cada uno.</li>
+                    <li><strong>Grafía musical:</strong> qué es, cuándo y quién la desarrolló, y su evolución desde la Edad Media hasta el Barroco.</li>
+                    <li><strong>Pentagrama:</strong> clave de Sol y escala de Do.</li>
+                    <li><strong>Figuras y silencios:</strong> cómo se dibujan y sus valores numéricos.</li>
+                  </ul>
+                </div>
+              </details>
+              <div class="card-footer">
+                <span><small>Entrega</small><strong>A confirmar</strong></span>
+                <a class="button button-download" href="./assets/pdf/Música - 1.º año (ESRN N.º 23).pdf" target="_blank" rel="noopener">Descargar TP</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-6 material-item" data-turno="manana" data-course="1">
+            <article class="material-card h-100">
+              <div class="card-meta">
+                <span class="course-badge">1.º año</span>
+                <span>Acreditación de saberes</span>
+              </div>
+              <div class="card-icon" aria-hidden="true">✎</div>
+              <h3>Artes Visuales</h3>
+              <p class="card-teacher">Prof. Cecilia Cofré</p>
+              <p>Trabajo práctico integrador: marco teórico, producción visual «Un paisaje imaginario» y fundamentación.</p>
+              <details>
+                <summary>Ver saberes prioritarios</summary>
+                <div class="explanation">
+                  <ul>
+                    <li>Comunicación y comunicación visual.</li>
+                    <li>Alfabeto visual: punto, línea, formas (naturales, geométricas y creadas) y texturas (visuales y táctiles).</li>
+                    <li>Simetría axial y radial.</li>
+                    <li>Representar la tridimensión en el plano: indicadores espaciales y perspectiva frontal.</li>
+                    <li>Círculo cromático: colores primarios, secundarios y terciarios.</li>
+                  </ul>
+                </div>
+              </details>
+              <div class="card-footer">
+                <span><small>Entrega</small><strong>A confirmar</strong></span>
+                <a class="button button-download" href="./assets/pdf/Programa de Acreditación de Saberes - 1.º año - Artes Visuales (ESRN N.º 23).pdf" target="_blank" rel="noopener">Descargar TP</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-6 material-item" data-turno="manana" data-course="1">
+            <article class="material-card h-100">
+              <div class="card-meta">
+                <span class="course-badge">1.º año</span>
+                <span>ESRN N.º 23</span>
+              </div>
+              <div class="card-icon" aria-hidden="true">☺</div>
+              <h3>Teatro</h3>
+              <p class="card-teacher">Prof. Micaela Araujo</p>
+              <p>Cinco trabajos prácticos: introducción al teatro, disciplinas del hecho teatral, cuerpo y voz del actor, juego dramático y acción dramática.</p>
+              <details>
+                <summary>Ver saberes prioritarios</summary>
+                <div class="explanation">
+                  <ul>
+                    <li><strong>Introducción al teatro:</strong> qué es el teatro, cómo es un teatro y quiénes participan en el hecho teatral.</li>
+                    <li><strong>Cuerpo y voz:</strong> esquema corporal, ubicación espacial y la voz como herramienta expresiva.</li>
+                    <li><strong>Juego dramático:</strong> improvisación de situaciones imaginarias.</li>
+                    <li><strong>Movimiento y acción dramática:</strong> diseño de acciones y secuencia lógica.</li>
+                  </ul>
+                </div>
+              </details>
+              <div class="card-footer">
+                <span><small>Entrega</small><strong>A confirmar</strong></span>
+                <a class="button button-download" href="./assets/pdf/Teatro - 1.º año - Trabajos Prácticos 1 a 5 (ESRN N.º 23).pdf" target="_blank" rel="noopener">Descargar los 5 TP</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-6 material-item" data-turno="manana" data-course="2">
+            <article class="material-card h-100">
+              <div class="card-meta">
+                <span class="course-badge">2.º año</span>
+                <span>ESRN N.º 23</span>
+              </div>
+              <div class="card-icon" aria-hidden="true">♪</div>
+              <h3>Música</h3>
+              <p class="card-teacher">Prof. Cristian Contreras</p>
+              <p>Siete trabajos prácticos: sonido, ambiente sonoro, contaminación acústica, grafía musical y elementos de la música. Se acredita con los 7 TP completos.</p>
+              <details>
+                <summary>Ver saberes prioritarios</summary>
+                <div class="explanation">
+                  <ul>
+                    <li><strong>Eje 1 · Notación y ritmo:</strong> repaso del sonido, ambiente sonoro, contaminación acústica, partitura y ritmo.</li>
+                    <li><strong>Eje 2 · Melodía y armonía:</strong> diferencia entre ritmo, melodía y armonía, y cómo se combinan.</li>
+                    <li><strong>Eje 3 · Textura y forma:</strong> monofonía, homofonía y polifonía; estructura de una canción.</li>
+                    <li><strong>Eje 4 · Géneros, contexto y usos:</strong> qué es música, géneros, funciones y gusto musical.</li>
+                  </ul>
+                </div>
+              </details>
+              <div class="card-footer">
+                <span><small>Entrega</small><strong>A confirmar</strong></span>
+                <a class="button button-download" href="./assets/pdf/Música - 2.º año - Trabajos Prácticos 1 a 7 (ESRN N.º 23).pdf" target="_blank" rel="noopener">Descargar los 7 TP</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-6 material-item" data-turno="manana" data-course="2">
+            <article class="material-card h-100">
+              <div class="card-meta">
+                <span class="course-badge">2.º año</span>
+                <span>Acreditación de saberes</span>
+              </div>
+              <div class="card-icon" aria-hidden="true">✎</div>
+              <h3>Artes Visuales</h3>
+              <p class="card-teacher">Prof. Cecilia Cofré</p>
+              <p>Trabajo práctico integrador: marco teórico, producción visual «Una imagen, diferentes miradas» y fundamentación.</p>
+              <details>
+                <summary>Ver saberes prioritarios</summary>
+                <div class="explanation">
+                  <ul>
+                    <li>Comunicación visual y lectura de imágenes (denotativa y connotativa).</li>
+                    <li>Punto, línea y textura.</li>
+                    <li>Organización del espacio: simetrías, peso compositivo, ritmo de agrupamiento y relación figura-fondo.</li>
+                    <li>Profundidad: indicadores espaciales y perspectiva lineal y oblicua.</li>
+                    <li>Imagen figurativa y abstracta; percepción visual.</li>
+                    <li>Color: tono, valor, saturación, complementarios, policromía, monocromía y acromía.</li>
+                  </ul>
+                </div>
+              </details>
+              <div class="card-footer">
+                <span><small>Entrega</small><strong>A confirmar</strong></span>
+                <a class="button button-download" href="./assets/pdf/2.º año - Teatro  (ESRN N.º 23).pdf" target="_blank" rel="noopener">Descargar TP</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-6 material-item" data-turno="manana" data-course="2">
+            <article class="material-card h-100">
+              <div class="card-meta">
+                <span class="course-badge">2.º año</span>
+                <span>ESRN N.º 23</span>
+              </div>
+              <div class="card-icon" aria-hidden="true">☺</div>
+              <h3>Teatro</h3>
+              <p class="card-teacher">Prof. Micaela Araujo</p>
+              <p>Cinco trabajos prácticos: estructura dramática (Raúl Serrano), escritura y análisis de una historia, origen del teatro argentino y circo criollo. Incluye material de estudio adicional.</p>
+              <details>
+                <summary>Ver saberes prioritarios</summary>
+                <div class="explanation">
+                  <ul>
+                    <li><strong>Estructura dramática</strong> según Raúl Serrano: conflicto, entorno, sujeto, acción física y texto.</li>
+                    <li><strong>Creatividad:</strong> escribir una historia con inicio, nudo y desenlace, y analizarla.</li>
+                    <li><strong>Teatro argentino:</strong> el Teatro de la Ranchería y la Revolución de Mayo.</li>
+                    <li><strong>Circo criollo:</strong> los hermanos Podestá y «Juan Moreira».</li>
+                  </ul>
+                </div>
+              </details>
+              <div class="card-footer">
+                <span><small>Entrega</small><strong>A confirmar</strong></span>
+                <a class="button button-download" href="./assets/pdf/Teatro - 2.º año - Programa y Trabajos Prácticos 1 a 5 (ESRN N.º 23).pdf" target="_blank" rel="noopener">Descargar los 5 TP</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-6 material-item" data-turno="manana" data-course="3">
+            <article class="material-card h-100">
+              <div class="card-meta">
+                <span class="course-badge">3.º año</span>
+                <span>TP 1 y TP 2</span>
+              </div>
+              <div class="card-icon" aria-hidden="true">✦</div>
+              <h3>Vanguardias latinoamericanas (1920–1930)</h3>
+              <p class="card-teacher">Prof. Cristian Contreras · Prof. Cecilia Cofré · Prof. Micaela Araujo</p>
+              <p>TP 1 (1.er cuatrimestre): marco general, con contexto, movimientos y análisis de una obra. TP 2 (2.º cuatrimestre): cada estudiante elige un país y reúne el contenido de su página, usando la IA con buenos prompts y verificando la información.</p>
+              <div class="card-footer">
+                <span><small>Entrega</small><strong>A confirmar</strong></span>
+                <a class="button button-download" href="./assets/pdf/Vanguardias latinoamericanas - 3.º año (ESRN N.º 23).pdf" target="_blank" rel="noopener">Descargar los 2 TP</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-6 material-item" data-turno="manana" data-course="4">
+            <article class="material-card h-100">
+              <div class="card-meta">
+                <span class="course-badge">4.º año</span>
+                <span>1.er cuatrimestre</span>
+              </div>
+              <div class="card-icon" aria-hidden="true">✦</div>
+              <h3>De la Edad Media al Expresionismo</h3>
+              <p class="card-teacher">Prof. Cristian Contreras · Prof. Micaela Araujo · Prof. Cecilia Cofré</p>
+              <p>Trabajo integrador del primer cuatrimestre: recorrido por las épocas del arte, con producciones de Música, Teatro y Artes Visuales y defensa oral. Para acreditar hay que entregar este integrador y el del segundo cuatrimestre.</p>
+              <details>
+                <summary>Ver saberes prioritarios</summary>
+                <div class="explanation">
+                  <ul>
+                    <li><strong>Contexto histórico:</strong> Edad Media, Renacimiento, Barroco, Clasicismo, Romanticismo, Impresionismo y Expresionismo.</li>
+                    <li><strong>Del teocentrismo al ser humano:</strong> cambios del Renacimiento y evolución musical desde el canto gregoriano hasta el Barroco.</li>
+                    <li><strong>Del orden al sentimiento:</strong> sonata, sinfonía, concierto y cuarteto; diferencias entre Clasicismo y Romanticismo.</li>
+                    <li><strong>De la luz a la emoción:</strong> Impresionismo, Expresionismo, atonalidad, dodecafonismo y «El grito» de Munch.</li>
+                    <li>Producciones visuales y textos teatrales (solo escritos), reflexión final y defensa oral.</li>
+                  </ul>
+                </div>
+              </details>
+              <div class="card-footer">
+                <span><small>Entrega</small><strong>A confirmar</strong></span>
+                <a class="button button-download" href="./assets/pdf/TP Integrador Lenguajes Artísticos - 4.º año (ESRN N.º 23).pdf" target="_blank" rel="noopener">Descargar TP</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-6 material-item" data-turno="manana" data-course="4">
+            <article class="material-card h-100">
+              <div class="card-meta">
+                <span class="course-badge">4.º año</span>
+                <span>2.º cuatrimestre</span>
+              </div>
+              <div class="card-icon" aria-hidden="true">✦</div>
+              <h3>Paradigmas, Vanguardias y Collage</h3>
+              <p class="card-teacher">Prof. Cristian Contreras · Prof. Micaela Araujo · Prof. Cecilia Cofré</p>
+              <p>Trabajo integrador del segundo cuatrimestre: tres trabajos prácticos (paradigmas, collage y vanguardias) y un cierre integrador, con entrega escrita y defensa oral.</p>
+              <details>
+                <summary>Ver saberes prioritarios</summary>
+                <div class="explanation">
+                  <ul>
+                    <li><strong>Paradigmas:</strong> paradigma cultural y paradigma de la ruptura; el paso de la Edad Moderna a la Edad Contemporánea.</li>
+                    <li><strong>Vanguardias del siglo XIX-XX:</strong> Fauvismo, Cubismo, Futurismo, Dadaísmo y Surrealismo; atonalidad y dodecafonismo.</li>
+                    <li><strong>Collage:</strong> técnica y materiales, collage propio y collage sonoro.</li>
+                    <li><strong>Cierre integrador:</strong> reflexión final, playlist, monólogo y lámina que une los tres temas.</li>
+                  </ul>
+                </div>
+              </details>
+              <div class="card-footer">
+                <span><small>Entrega</small><strong>A confirmar</strong></span>
+                <a class="button button-download" href="./assets/pdf/TP Integrador Lenguajes Artísticos - 4.º año (ESRN N.º 23).pdf" target="_blank" rel="noopener">Descargar TP</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-6 material-item" data-turno="tarde" data-course="1">
+            <article class="material-card h-100">
+              <div class="card-meta">
+                <span class="course-badge">1.º año</span>
+                <span>ESRN N.º 23</span>
+              </div>
+              <div class="card-icon" aria-hidden="true">♪</div>
+              <h3>Música</h3>
+              <p class="card-teacher">Prof. Cristian Contreras</p>
+              <p>Trabajo práctico con siete consignas: sonido y ruido, elementos del sonido, grafía musical, figuras y silencios, pentagrama y escala de Do.</p>
+              <details>
+                <summary>Ver saberes prioritarios</summary>
+                <div class="explanation">
+                  <ul>
+                    <li><strong>Sonido y ruido:</strong> diferencias y gráficos de sus ondas.</li>
+                    <li><strong>Elementos del sonido:</strong> cuáles son y qué explica cada uno.</li>
+                    <li><strong>Grafía musical:</strong> qué es, cuándo y quién la desarrolló, y su evolución desde la Edad Media hasta el Barroco.</li>
+                    <li><strong>Pentagrama:</strong> clave de Sol y escala de Do.</li>
+                    <li><strong>Figuras y silencios:</strong> cómo se dibujan y sus valores numéricos.</li>
+                  </ul>
+                </div>
+              </details>
+              <div class="card-footer">
+                <span><small>Entrega</small><strong>A confirmar</strong></span>
+                <a class="button button-download" href="./assets/pdf/Música - 1.º año (ESRN N.º 23).pdf" target="_blank" rel="noopener">Descargar TP</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-6 material-item" data-turno="tarde" data-course="1">
+            <article class="material-card h-100">
+              <div class="card-meta">
+                <span class="course-badge">1.º año</span>
+                <span>Acreditación de saberes</span>
+              </div>
+              <div class="card-icon" aria-hidden="true">✎</div>
+              <h3>Artes Visuales</h3>
+              <p class="card-teacher">Prof. Cecilia Cofré</p>
+              <p>Trabajo práctico integrador: marco teórico, producción visual «Un paisaje imaginario» y fundamentación.</p>
+              <details>
+                <summary>Ver saberes prioritarios</summary>
+                <div class="explanation">
+                  <ul>
+                    <li>Comunicación y comunicación visual.</li>
+                    <li>Alfabeto visual: punto, línea, formas (naturales, geométricas y creadas) y texturas (visuales y táctiles).</li>
+                    <li>Simetría axial y radial.</li>
+                    <li>Representar la tridimensión en el plano: indicadores espaciales y perspectiva frontal.</li>
+                    <li>Círculo cromático: colores primarios, secundarios y terciarios.</li>
+                  </ul>
+                </div>
+              </details>
+              <div class="card-footer">
+                <span><small>Entrega</small><strong>A confirmar</strong></span>
+                <a class="button button-download" href="./assets/pdf/Programa de Acreditación de Saberes - 1.º año - Artes Visuales (ESRN N.º 23).pdf" target="_blank" rel="noopener">Descargar TP</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-6 material-item" data-turno="tarde" data-course="1">
+            <article class="material-card h-100">
+              <div class="card-meta">
+                <span class="course-badge">1.º año</span>
+                <span>ESRN N.º 23</span>
+              </div>
+              <div class="card-icon" aria-hidden="true">☺</div>
+              <h3>Teatro</h3>
+              <p class="card-teacher">Prof. Micaela Araujo</p>
+              <p>Cinco trabajos prácticos: introducción al teatro, disciplinas del hecho teatral, cuerpo y voz del actor, juego dramático y acción dramática.</p>
+              <details>
+                <summary>Ver saberes prioritarios</summary>
+                <div class="explanation">
+                  <ul>
+                    <li><strong>Introducción al teatro:</strong> qué es el teatro, cómo es un teatro y quiénes participan en el hecho teatral.</li>
+                    <li><strong>Cuerpo y voz:</strong> esquema corporal, ubicación espacial y la voz como herramienta expresiva.</li>
+                    <li><strong>Juego dramático:</strong> improvisación de situaciones imaginarias.</li>
+                    <li><strong>Movimiento y acción dramática:</strong> diseño de acciones y secuencia lógica.</li>
+                  </ul>
+                </div>
+              </details>
+              <div class="card-footer">
+                <span><small>Entrega</small><strong>A confirmar</strong></span>
+                <a class="button button-download" href="./assets/pdf/Teatro - 1.º año - Trabajos Prácticos 1 a 5 (ESRN N.º 23).pdf" target="_blank" rel="noopener">Descargar los 5 TP</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-6 material-item" data-turno="tarde" data-course="2">
+            <article class="material-card h-100">
+              <div class="card-meta">
+                <span class="course-badge">2.º año</span>
+                <span>ESRN N.º 23</span>
+              </div>
+              <div class="card-icon" aria-hidden="true">♪</div>
+              <h3>Música</h3>
+              <p class="card-teacher">Prof. Cristian Contreras</p>
+              <p>Siete trabajos prácticos: sonido, ambiente sonoro, contaminación acústica, grafía musical y elementos de la música. Se acredita con los 7 TP completos.</p>
+              <details>
+                <summary>Ver saberes prioritarios</summary>
+                <div class="explanation">
+                  <ul>
+                    <li><strong>Eje 1 · Notación y ritmo:</strong> repaso del sonido, ambiente sonoro, contaminación acústica, partitura y ritmo.</li>
+                    <li><strong>Eje 2 · Melodía y armonía:</strong> diferencia entre ritmo, melodía y armonía, y cómo se combinan.</li>
+                    <li><strong>Eje 3 · Textura y forma:</strong> monofonía, homofonía y polifonía; estructura de una canción.</li>
+                    <li><strong>Eje 4 · Géneros, contexto y usos:</strong> qué es música, géneros, funciones y gusto musical.</li>
+                  </ul>
+                </div>
+              </details>
+              <div class="card-footer">
+                <span><small>Entrega</small><strong>A confirmar</strong></span>
+                <a class="button button-download" href="./assets/pdf/Música - 2.º año - Trabajos Prácticos 1 a 7 (ESRN N.º 23).pdf" target="_blank" rel="noopener">Descargar los 7 TP</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-6 material-item" data-turno="tarde" data-course="2">
+            <article class="material-card h-100">
+              <div class="card-meta">
+                <span class="course-badge">2.º año</span>
+                <span>Acreditación de saberes</span>
+              </div>
+              <div class="card-icon" aria-hidden="true">✎</div>
+              <h3>Artes Visuales</h3>
+              <p class="card-teacher">Prof. Cecilia Cofré</p>
+              <p>Trabajo práctico integrador: marco teórico, producción visual «Una imagen, diferentes miradas» y fundamentación.</p>
+              <details>
+                <summary>Ver saberes prioritarios</summary>
+                <div class="explanation">
+                  <ul>
+                    <li>Comunicación visual y lectura de imágenes (denotativa y connotativa).</li>
+                    <li>Punto, línea y textura.</li>
+                    <li>Organización del espacio: simetrías, peso compositivo, ritmo de agrupamiento y relación figura-fondo.</li>
+                    <li>Profundidad: indicadores espaciales y perspectiva lineal y oblicua.</li>
+                    <li>Imagen figurativa y abstracta; percepción visual.</li>
+                    <li>Color: tono, valor, saturación, complementarios, policromía, monocromía y acromía.</li>
+                  </ul>
+                </div>
+              </details>
+              <div class="card-footer">
+                <span><small>Entrega</small><strong>A confirmar</strong></span>
+                <a class="button button-download" href="./assets/pdf/2.º año - Teatro  (ESRN N.º 23).pdf" target="_blank" rel="noopener">Descargar TP</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-6 material-item" data-turno="tarde" data-course="2">
+            <article class="material-card h-100">
+              <div class="card-meta">
+                <span class="course-badge">2.º año</span>
+                <span>ESRN N.º 23</span>
+              </div>
+              <div class="card-icon" aria-hidden="true">☺</div>
+              <h3>Teatro</h3>
+              <p class="card-teacher">Prof. Micaela Araujo</p>
+              <p>Cinco trabajos prácticos: estructura dramática (Raúl Serrano), escritura y análisis de una historia, origen del teatro argentino y circo criollo. Incluye material de estudio adicional.</p>
+              <details>
+                <summary>Ver saberes prioritarios</summary>
+                <div class="explanation">
+                  <ul>
+                    <li><strong>Estructura dramática</strong> según Raúl Serrano: conflicto, entorno, sujeto, acción física y texto.</li>
+                    <li><strong>Creatividad:</strong> escribir una historia con inicio, nudo y desenlace, y analizarla.</li>
+                    <li><strong>Teatro argentino:</strong> el Teatro de la Ranchería y la Revolución de Mayo.</li>
+                    <li><strong>Circo criollo:</strong> los hermanos Podestá y «Juan Moreira».</li>
+                  </ul>
+                </div>
+              </details>
+              <div class="card-footer">
+                <span><small>Entrega</small><strong>A confirmar</strong></span>
+                <a class="button button-download" href="./assets/pdf/Teatro - 2.º año - Programa y Trabajos Prácticos 1 a 5 (ESRN N.º 23).pdf" target="_blank" rel="noopener">Descargar los 5 TP</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-6 material-item" data-turno="tarde" data-course="3">
+            <article class="material-card h-100">
+              <div class="card-meta">
+                <span class="course-badge">3.º año</span>
+                <span>TP 1 y TP 2</span>
+              </div>
+              <div class="card-icon" aria-hidden="true">✦</div>
+              <h3>Vanguardias latinoamericanas (1920–1930)</h3>
+              <p class="card-teacher">Prof. Cristian Contreras · Prof. Cecilia Cofré</p>
+              <p>TP 1 (1.er cuatrimestre): marco general, con contexto, movimientos y análisis de una obra. TP 2 (2.º cuatrimestre): cada estudiante elige un país y reúne el contenido de su página, usando la IA con buenos prompts y verificando la información.</p>
+              <div class="card-footer">
+                <span><small>Entrega</small><strong>A confirmar</strong></span>
+                <a class="button button-download" href="./assets/pdf/Vanguardias latinoamericanas - 3.º año (ESRN N.º 23).pdf" target="_blank" rel="noopener">Descargar los 2 TP</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-6 material-item" data-turno="tarde" data-course="4">
+            <article class="material-card h-100">
+              <div class="card-meta">
+                <span class="course-badge">4.º año</span>
+                <span>1.er cuatrimestre</span>
+              </div>
+              <div class="card-icon" aria-hidden="true">✦</div>
+              <h3>De la Edad Media al Expresionismo</h3>
+              <p class="card-teacher">Prof. Cristian Contreras · Prof. Cecilia Cofré</p>
+              <p>Trabajo integrador del primer cuatrimestre: recorrido por las épocas del arte, con producciones de Música, Teatro y Artes Visuales y defensa oral. Para acreditar hay que entregar este integrador y el del segundo cuatrimestre.</p>
+              <details>
+                <summary>Ver saberes prioritarios</summary>
+                <div class="explanation">
+                  <ul>
+                    <li><strong>Contexto histórico:</strong> Edad Media, Renacimiento, Barroco, Clasicismo, Romanticismo, Impresionismo y Expresionismo.</li>
+                    <li><strong>Del teocentrismo al ser humano:</strong> cambios del Renacimiento y evolución musical desde el canto gregoriano hasta el Barroco.</li>
+                    <li><strong>Del orden al sentimiento:</strong> sonata, sinfonía, concierto y cuarteto; diferencias entre Clasicismo y Romanticismo.</li>
+                    <li><strong>De la luz a la emoción:</strong> Impresionismo, Expresionismo, atonalidad, dodecafonismo y «El grito» de Munch.</li>
+                    <li>Producciones visuales y textos teatrales (solo escritos), reflexión final y defensa oral.</li>
+                  </ul>
+                </div>
+              </details>
+              <div class="card-footer">
+                <span><small>Entrega</small><strong>A confirmar</strong></span>
+                <a class="button button-download" href="./assets/pdf/TP Integrador Lenguajes Artísticos - 4.º año (ESRN N.º 23).pdf" target="_blank" rel="noopener">Descargar TP</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-6 material-item" data-turno="tarde" data-course="4">
+            <article class="material-card h-100">
+              <div class="card-meta">
+                <span class="course-badge">4.º año</span>
+                <span>2.º cuatrimestre</span>
+              </div>
+              <div class="card-icon" aria-hidden="true">✦</div>
+              <h3>Paradigmas, Vanguardias y Collage</h3>
+              <p class="card-teacher">Prof. Cristian Contreras · Prof. Cecilia Cofré</p>
+              <p>Trabajo integrador del segundo cuatrimestre: tres trabajos prácticos (paradigmas, collage y vanguardias) y un cierre integrador, con entrega escrita y defensa oral.</p>
+              <details>
+                <summary>Ver saberes prioritarios</summary>
+                <div class="explanation">
+                  <ul>
+                    <li><strong>Paradigmas:</strong> paradigma cultural y paradigma de la ruptura; el paso de la Edad Moderna a la Edad Contemporánea.</li>
+                    <li><strong>Vanguardias del siglo XIX-XX:</strong> Fauvismo, Cubismo, Futurismo, Dadaísmo y Surrealismo; atonalidad y dodecafonismo.</li>
+                    <li><strong>Collage:</strong> técnica y materiales, collage propio y collage sonoro.</li>
+                    <li><strong>Cierre integrador:</strong> reflexión final, playlist, monólogo y lámina que une los tres temas.</li>
+                  </ul>
+                </div>
+              </details>
+              <div class="card-footer">
+                <span><small>Entrega</small><strong>A confirmar</strong></span>
+                <a class="button button-download" href="./assets/pdf/TP Integrador Lenguajes Artísticos - 4.º año (ESRN N.º 23).pdf" target="_blank" rel="noopener">Descargar TP</a>
+              </div>
+            </article>
+          </div>
+        </div>
+        <p id="empty-message" class="empty-message" hidden>No hay materiales publicados para este año.</p>
+
+        <div class="consultas-strip" role="note">
+          <strong>¿Tenés dudas?</strong>
+          <span>Consultas: miércoles turno mañana de 8 a 10 hs · miércoles turno tarde de 13:30 a 15:30 hs</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Pie de página ===== -->
+  <footer id="contacto" class="site-footer">
+    <div class="container">
+      <a class="brand" href="#inicio" aria-label="Volver al inicio">
+        <img class="brand-logo" src="assets/img/logo-esrn23.png" alt="Escudo de la ESRN N.º 23" width="48" height="48">
+        <span><strong>Lenguajes Artísticos</strong><small>ESRN N.º 23 · Cinco Saltos</small></span>
+      </a>
+
+      <div class="footer-turnos row g-4">
+        <div class="col-md-4">
+          <h3>Turno mañana</h3>
+          <p>Prof. Cristian Contreras <small>Música</small><br>Prof. Cecilia Cofré <small>Artes Visuales</small><br>Prof. Micaela Araujo <small>Teatro</small></p>
+        </div>
+        <div class="col-md-4">
+          <h3>Turno tarde</h3>
+          <p>Prof. Pablo Casas <small>Música</small><br>Prof. Silvana San Martín <small>Artes Visuales</small><br>Prof. Amelia Prieto <small>Teatro</small></p>
+        </div>
+        <div class="col-md-4">
+          <h3>Horario de consultas</h3>
+          <p>Miércoles · Turno mañana<br><small>8 a 10 hs</small><br>Miércoles · Turno tarde<br><small>13:30 a 15:30 hs</small></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
